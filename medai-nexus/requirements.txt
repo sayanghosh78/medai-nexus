@@ -1,0 +1,7 @@
+streamlit-lottie
+streamlit-option-menu
+streamlit
+pandas
+numpy
+requests
+plotly
